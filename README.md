@@ -1,4 +1,4 @@
-# Books.api 📚
+# Book.api 📚
 # 📚 Book API (Laravel + JWT Auth)
 
 Book API adalah proyek backend RESTful sederhana yang dibangun menggunakan **Laravel 12** dengan **JWT Authentication**.  
